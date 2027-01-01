@@ -1,0 +1,7 @@
+# Falsos positivos auditados em 2027-01-01: nomes de chaves do localStorage, sem credenciais.
+# Exceções restritas por commit, arquivo, regra e linha; não desabilitar generic-api-key.
+60f08982fb72fbecf8687d4e0fb50c4c5f747b5a:index.html:generic-api-key:2150
+0904f703914f1982697beb1cc47e32d976e01455:index.html:generic-api-key:2150
+b6e6ea7c904424f5a589ec64c31dea61feebcfe2:index.html:generic-api-key:1114
+b5ab9ed3bcd2b551e7cef86c096007fc79dee81a:index.html:generic-api-key:1114
+aec2bbdf7b837fdc7784aab8f46c6f61b5cb8948:index.html:generic-api-key:1113
